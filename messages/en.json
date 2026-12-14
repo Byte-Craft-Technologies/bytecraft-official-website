@@ -51,20 +51,8 @@
       "description": "Production deployment and maintenance of your applications.",
       "details": ["Cloud deployment", "CI/CD pipelines", "Maintenance & support"]
     },
-    "techTitle": "Technologies we master",
-    "techDescription": "A modern and proven tech stack",
     "agileTitle": "Agile Methodology",
     "agileDescription": "Sprints, iterations, and continuous delivery",
-    "categories": {
-      "frontend": "Frontend",
-      "backend": "Backend",
-      "mobile": "Mobile",
-      "database": "Database",
-      "ai": "AI",
-      "orm": "ORM",
-      "devops": "DevOps",
-      "cms": "CMS"
-    },
     "ctaText": "Need a custom service?",
     "ctaButton": "Let's discuss your project"
   },

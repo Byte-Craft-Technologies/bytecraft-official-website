@@ -64,26 +64,6 @@ const Services = () => {
     },
   ];
 
-  const technologies = [
-    { name: 'React JS', category: 'frontend' },
-    { name: 'Next.js', category: 'frontend' },
-    { name: 'React Native', category: 'mobile' },
-    { name: 'Spring Boot', category: 'backend' },
-    { name: 'Spring Security', category: 'backend' },
-    { name: 'FastAPI', category: 'backend' },
-    { name: 'Express TS', category: 'backend' },
-    { name: 'Python', category: 'backend' },
-    { name: 'LangChain', category: 'ai' },
-    { name: 'Spring AI', category: 'ai' },
-    { name: 'PostgreSQL', category: 'database' },
-    { name: 'Prisma', category: 'orm' },
-    { name: 'Alembic', category: 'orm' },
-    { name: 'Docker', category: 'devops' },
-    { name: 'Nginx', category: 'devops' },
-    { name: 'GitHub Actions', category: 'devops' },
-    { name: 'WordPress', category: 'cms' },
-  ];
-
   return (
     <section className="py-24 bg-gradient-to-b from-[#0a0a1a] to-[#0d1525] relative overflow-hidden" id="services">
       {/* Background decorations */}
@@ -165,30 +145,6 @@ const Services = () => {
               </div>
             );
           })}
-        </div>
-
-        {/* Technologies Section */}
-        <div className="mt-20">
-          <div className="text-center mb-10">
-            <h3 className="text-2xl font-bold text-white mb-2">{t('techTitle')}</h3>
-            <p className="text-gray-400">{t('techDescription')}</p>
-          </div>
-
-          <div className="flex flex-wrap justify-center gap-3">
-            {technologies.map((tech, index) => (
-              <div
-                key={index}
-                className="group px-5 py-3 rounded-xl bg-white/5 border border-white/10 hover:border-cyan-500/30 hover:bg-white/10 transition-all duration-300 cursor-default"
-              >
-                <span className="text-white font-medium group-hover:text-cyan-400 transition-colors">
-                  {tech.name}
-                </span>
-                <span className="ml-2 text-xs text-gray-500">
-                  {t(`categories.${tech.category}`)}
-                </span>
-              </div>
-            ))}
-          </div>
         </div>
 
         {/* Agile badge */}

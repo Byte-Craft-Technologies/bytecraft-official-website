@@ -51,20 +51,8 @@
       "description": "Mise en production et maintenance de vos applications.",
       "details": ["Déploiement cloud", "Pipelines CI/CD", "Maintenance et support"]
     },
-    "techTitle": "Technologies maîtrisées",
-    "techDescription": "Une stack technique moderne et éprouvée",
     "agileTitle": "Méthodologie Agile",
     "agileDescription": "Sprints, itérations et livraisons continues",
-    "categories": {
-      "frontend": "Frontend",
-      "backend": "Backend",
-      "mobile": "Mobile",
-      "database": "Base de données",
-      "ai": "IA",
-      "orm": "ORM",
-      "devops": "DevOps",
-      "cms": "CMS"
-    },
     "ctaText": "Besoin d'un service sur mesure ?",
     "ctaButton": "Discutons de votre projet"
   },
