@@ -2,7 +2,6 @@
 
 import React, { useState, useEffect } from 'react';
 import ParticleBackground from './ParticleBackground';
-import Button from './button';
 import HeroVisual from './HeroVisual';
 import { useTranslations } from 'next-intl';
 
@@ -90,14 +89,14 @@ const Hero = () => {
 
               {/* CTA Buttons */}
               <div className="flex flex-wrap gap-4">
-                <Button
-                  name={t('cta1')}
-                  link={currentSlide.link}
-                  borderStyle="rounded-full px-8 py-4"
-                  fontStyle="text-base font-semibold"
-                  bgColor="bg-gradient-to-r from-cyan-500 to-primary hover:shadow-lg hover:shadow-cyan-500/25"
-                  textColor="text-white"
-                />
+                <a
+                  href="https://cal.com/mahugnon-honore-hpfzyl"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 rounded-full px-8 py-4 text-base font-semibold text-white bg-gradient-to-r from-cyan-500 to-primary shadow-lg hover:shadow-xl hover:shadow-cyan-500/25 transform transition-all duration-300 ease-out hover:scale-105 active:scale-95"
+                >
+                  <span>{t('cta1')}</span>
+                </a>
                 <a
                   href="#realisations"
                   className="group flex items-center gap-2 px-8 py-4 rounded-full border border-white/20 text-white hover:border-cyan-400/50 hover:bg-white/5 transition-all duration-300 backdrop-blur-sm"
