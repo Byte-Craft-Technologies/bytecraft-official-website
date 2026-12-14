@@ -35,6 +35,33 @@ const Services = () => {
       technologies: ['Docker', 'Vercel', 'GitHub Actions'],
       color: 'from-cyan-500 to-blue-500',
     },
+    {
+      id: 'webapp',
+      icon: '💻',
+      titleKey: 'webapp.title',
+      descriptionKey: 'webapp.description',
+      detailsKey: 'webapp.details',
+      technologies: ['React JS', 'Next.js', 'Spring Boot'],
+      color: 'from-indigo-500 to-blue-500',
+    },
+    {
+      id: 'mobile',
+      icon: '📱',
+      titleKey: 'mobile.title',
+      descriptionKey: 'mobile.description',
+      detailsKey: 'mobile.details',
+      technologies: ['React Native', 'Java', 'Spring Boot'],
+      color: 'from-orange-500 to-red-500',
+    },
+    {
+      id: 'ai',
+      icon: '🤖',
+      titleKey: 'ai.title',
+      descriptionKey: 'ai.description',
+      detailsKey: 'ai.details',
+      technologies: ['Python', 'OpenAI', 'LangChain'],
+      color: 'from-purple-500 to-pink-500',
+    },
   ];
 
   return (
@@ -119,8 +146,6 @@ const Services = () => {
             );
           })}
         </div>
-
-        <p className="text-center text-gray-400 -mt-12 mb-20">{t('others')}</p>
 
         {/* Agile badge */}
         <div className="mt-16 flex justify-center">

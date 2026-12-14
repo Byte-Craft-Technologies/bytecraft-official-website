@@ -36,9 +36,23 @@
       "description": "Your site stays up to date, backed up and secure, with someone to talk to.",
       "details": ["Updates and backups", "Fixes and support", "No long-term commitment"]
     },
-    "agileTitle": "Agile Methodology",
-    "agileDescription": "Sprints, iterations, and continuous delivery",
-    "others": "Need something else? We also build mobile apps, APIs, AI and technical consulting.",
+    "webapp": {
+      "title": "Web application",
+      "description": "A custom online tool to run your business, available from any browser.",
+      "details": ["Customer and team areas", "Dashboards and tracking", "Invoicing, stock, scheduling"]
+    },
+    "mobile": {
+      "title": "Mobile app",
+      "description": "An app for iPhone and Android that your customers install on their phone.",
+      "details": ["iPhone and Android", "Notifications for your customers", "Works even without a connection"]
+    },
+    "ai": {
+      "title": "Artificial intelligence",
+      "description": "Assistants and automations that save you time every day.",
+      "details": ["Assistant that answers your customers", "Repetitive tasks automated", "Connected to your existing tools"]
+    },
+    "agileTitle": "A project you follow step by step",
+    "agileDescription": "You see the work progress and approve each stage",
     "ctaText": "Need a custom service?",
     "ctaButton": "Let's discuss your project"
   },

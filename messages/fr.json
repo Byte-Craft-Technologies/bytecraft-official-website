@@ -36,9 +36,23 @@
       "description": "Votre site reste à jour, sauvegardé et sécurisé, avec quelqu'un à qui parler.",
       "details": ["Mises à jour et sauvegardes", "Corrections et support", "Sans engagement long"]
     },
-    "agileTitle": "Méthodologie Agile",
-    "agileDescription": "Sprints, itérations et livraisons continues",
-    "others": "Besoin d'autre chose ? Nous réalisons aussi des applications mobiles, des API, de l'IA et du conseil technique.",
+    "webapp": {
+      "title": "Application web",
+      "description": "Un outil en ligne sur mesure pour gérer votre activité, accessible depuis n'importe quel navigateur.",
+      "details": ["Espace client et espace équipe", "Tableaux de bord et suivi", "Facturation, stocks, planning"]
+    },
+    "mobile": {
+      "title": "Application mobile",
+      "description": "Une application pour iPhone et Android, que vos clients installent sur leur téléphone.",
+      "details": ["iPhone et Android", "Notifications pour vos clients", "Fonctionne même sans connexion"]
+    },
+    "ai": {
+      "title": "Intelligence artificielle",
+      "description": "Des assistants et automatisations qui vous font gagner du temps au quotidien.",
+      "details": ["Assistant qui répond à vos clients", "Tâches répétitives automatisées", "Intégré à vos outils existants"]
+    },
+    "agileTitle": "Un projet suivi pas à pas",
+    "agileDescription": "Vous voyez le travail avancer et vous validez chaque étape",
     "ctaText": "Besoin d'un service sur mesure ?",
     "ctaButton": "Discutons de votre projet"
   },
