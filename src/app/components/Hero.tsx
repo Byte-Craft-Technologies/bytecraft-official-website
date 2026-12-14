@@ -74,12 +74,6 @@ const Hero = () => {
             {/* Text Content */}
             <div className={`space-y-8 transition-all duration-700 ${isAnimating ? 'opacity-0 translate-y-4' : 'opacity-100 translate-y-0'}`}>
               <div className="space-y-6">
-                {/* Badge */}
-                <div className="inline-flex items-center px-4 py-2 rounded-full bg-white/5 border border-cyan-500/20 backdrop-blur-sm">
-                  <span className="w-2 h-2 rounded-full bg-cyan-400 animate-pulse mr-3"></span>
-                  <span className="text-cyan-300/90 text-sm font-medium">{t('badge')}</span>
-                </div>
-
                 {/* Title */}
                 <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
                   {t('title1')}
