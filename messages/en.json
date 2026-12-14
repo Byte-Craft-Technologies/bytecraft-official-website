@@ -19,40 +19,26 @@
   },
   "services": {
     "badge": "Our Services",
-    "title": "Custom digital solutions",
-    "description": "From design to production, we support you at every stage of your digital project with an agile approach.",
-    "web": {
-      "title": "Web Development",
-      "description": "Modern, fast, and responsive websites and web applications.",
-      "details": ["Corporate & showcase sites", "Complex web applications", "E-commerce & marketplaces", "Dashboards & back-office"]
+    "title": "What we do for service businesses",
+    "description": "A website that presents your business, online booking and payment, then ongoing support.",
+    "site": {
+      "title": "Showcase website",
+      "description": "A clear, fast website that presents your business and brings you calls.",
+      "details": ["5 pages that fit every screen", "Basic SEO", "Contact form and WhatsApp", "Delivered in 10 days"]
     },
-    "mobile": {
-      "title": "Mobile Applications",
-      "description": "Native and cross-platform applications for iOS and Android.",
-      "details": ["iOS & Android apps", "Cross-platform (React Native)", "API & services integration", "Push notifications & offline"]
+    "booking": {
+      "title": "Online booking",
+      "description": "Your customers book and pay online, and you manage everything from a simple back office.",
+      "details": ["Online booking 24/7", "Secure online payment", "Back office to manage your slots", "Delivered in 4 to 6 weeks"]
     },
-    "backend": {
-      "title": "Backend & APIs",
-      "description": "Robust architectures and secure APIs for your applications.",
-      "details": ["RESTful & GraphQL APIs", "Microservices", "Databases", "Security & authentication"]
-    },
-    "ai": {
-      "title": "Artificial Intelligence",
-      "description": "AI solutions integration to automate and optimize your processes.",
-      "details": ["Intelligent chatbots", "Automation", "LLM integration"]
-    },
-    "consulting": {
-      "title": "Consulting & Specifications",
-      "description": "Support in defining and specifying your needs.",
-      "details": ["Needs analysis", "Requirements documents", "Technical architecture", "Technology choices"]
-    },
-    "deploy": {
-      "title": "Deployment & DevOps",
-      "description": "Production deployment and maintenance of your applications.",
-      "details": ["Cloud deployment", "CI/CD pipelines", "Maintenance & support"]
+    "care": {
+      "title": "Maintenance and support",
+      "description": "Your site stays up to date, backed up and secure, with someone to talk to.",
+      "details": ["Updates and backups", "Fixes and support", "No long-term commitment"]
     },
     "agileTitle": "Agile Methodology",
     "agileDescription": "Sprints, iterations, and continuous delivery",
+    "others": "Need something else? We also build mobile apps, APIs, AI and technical consulting.",
     "ctaText": "Need a custom service?",
     "ctaButton": "Let's discuss your project"
   },

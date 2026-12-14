@@ -19,40 +19,26 @@
   },
   "services": {
     "badge": "Nos Services",
-    "title": "Solutions digitales sur mesure",
-    "description": "De la conception à la mise en production, nous vous accompagnons à chaque étape de votre projet digital avec une approche agile.",
-    "web": {
-      "title": "Développement Web",
-      "description": "Sites web et applications web modernes, performants et adaptés à tous les écrans.",
-      "details": ["Sites vitrines et sites d'entreprise", "Applications web complexes", "E-commerce et places de marché", "Tableaux de bord et back-office"]
+    "title": "Ce que nous faisons pour les PME de services",
+    "description": "Un site qui présente votre activité, des réservations et des paiements en ligne, puis un suivi dans la durée.",
+    "site": {
+      "title": "Site vitrine",
+      "description": "Un site clair et rapide qui présente votre activité et vous apporte des appels.",
+      "details": ["5 pages adaptées à tous les écrans", "Référencement de base (SEO)", "Formulaire de contact et WhatsApp", "Livré en 10 jours"]
     },
-    "mobile": {
-      "title": "Applications Mobiles",
-      "description": "Applications natives et multiplateformes pour iOS et Android.",
-      "details": ["Applications iOS et Android", "Multiplateforme (React Native)", "Intégration d'API et de services", "Notifications push et mode hors ligne"]
+    "booking": {
+      "title": "Réservation en ligne",
+      "description": "Vos clients réservent et paient en ligne, vous gérez tout depuis un espace simple.",
+      "details": ["Réservation en ligne 24h/24", "Paiement en ligne sécurisé", "Back-office pour gérer vos créneaux", "Livré en 4 à 6 semaines"]
     },
-    "backend": {
-      "title": "Backend & APIs",
-      "description": "Architectures robustes et APIs sécurisées pour vos applications.",
-      "details": ["API REST et GraphQL", "Microservices", "Bases de données", "Sécurité et authentification"]
-    },
-    "ai": {
-      "title": "Intelligence Artificielle",
-      "description": "Intégration de solutions IA pour automatiser et optimiser vos processus.",
-      "details": ["Chatbots intelligents", "Automatisation", "Intégration de LLM"]
-    },
-    "consulting": {
-      "title": "Conseil & Spécifications",
-      "description": "Accompagnement dans la définition et la spécification de vos besoins.",
-      "details": ["Analyse des besoins", "Rédaction de cahiers des charges", "Architecture technique", "Choix technologiques"]
-    },
-    "deploy": {
-      "title": "Déploiement & DevOps",
-      "description": "Mise en production et maintenance de vos applications.",
-      "details": ["Déploiement cloud", "Pipelines CI/CD", "Maintenance et support"]
+    "care": {
+      "title": "Maintenance et support",
+      "description": "Votre site reste à jour, sauvegardé et sécurisé, avec quelqu'un à qui parler.",
+      "details": ["Mises à jour et sauvegardes", "Corrections et support", "Sans engagement long"]
     },
     "agileTitle": "Méthodologie Agile",
     "agileDescription": "Sprints, itérations et livraisons continues",
+    "others": "Besoin d'autre chose ? Nous réalisons aussi des applications mobiles, des API, de l'IA et du conseil technique.",
     "ctaText": "Besoin d'un service sur mesure ?",
     "ctaButton": "Discutons de votre projet"
   },
