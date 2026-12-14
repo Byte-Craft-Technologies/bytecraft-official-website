@@ -7,13 +7,10 @@ const Contact = () => {
   const t = useTranslations('contact');
   const [formData, setFormData] = useState({
     name: '',
-    email: '',
-    phone: '',
-    company: '',
+    contact: '',
     projectType: '',
     budget: '',
     currency: 'EUR',
-    message: '',
   });
 
   const currencies = [
@@ -84,13 +81,10 @@ const Contact = () => {
         setSubmitted(false);
         setFormData({
           name: '',
-          email: '',
-          phone: '',
-          company: '',
+          contact: '',
           projectType: '',
           budget: '',
           currency: 'EUR',
-          message: '',
         });
       }, 5000);
     } catch {
@@ -144,8 +138,8 @@ const Contact = () => {
                   📱
                 </div>
                 <h3 className="text-white font-semibold mb-1">{t('whatsapp')}</h3>
-                <a href="https://wa.me/0601147224" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-cyan-400 transition-colors">
-                  +33 601147224
+                <a href="https://wa.me/33759104247" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-cyan-400 transition-colors">
+                  +33 7 59 10 42 47
                 </a>
               </div>
 
@@ -224,45 +218,16 @@ const Contact = () => {
                     </div>
                     <div>
                       <label className="block text-sm font-medium text-gray-300 mb-2">
-                        {t('form.email')} *
-                      </label>
-                      <input
-                        type="email"
-                        name="email"
-                        value={formData.email}
-                        onChange={handleChange}
-                        required
-                        className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white placeholder-gray-500 focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 outline-none transition-colors"
-                        placeholder={t('form.emailPlaceholder')}
-                      />
-                    </div>
-                  </div>
-
-                  <div className="grid md:grid-cols-2 gap-6">
-                    <div>
-                      <label className="block text-sm font-medium text-gray-300 mb-2">
-                        {t('form.phone')}
-                      </label>
-                      <input
-                        type="tel"
-                        name="phone"
-                        value={formData.phone}
-                        onChange={handleChange}
-                        className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white placeholder-gray-500 focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 outline-none transition-colors"
-                        placeholder={t('form.phonePlaceholder')}
-                      />
-                    </div>
-                    <div>
-                      <label className="block text-sm font-medium text-gray-300 mb-2">
-                        {t('form.company')}
+                        {t('form.contact')} *
                       </label>
                       <input
                         type="text"
-                        name="company"
-                        value={formData.company}
+                        name="contact"
+                        value={formData.contact}
                         onChange={handleChange}
+                        required
                         className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white placeholder-gray-500 focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 outline-none transition-colors"
-                        placeholder={t('form.companyPlaceholder')}
+                        placeholder={t('form.contactPlaceholder')}
                       />
                     </div>
                   </div>
@@ -327,21 +292,6 @@ const Contact = () => {
                         </select>
                       </div>
                     </div>
-                  </div>
-
-                  <div>
-                    <label className="block text-sm font-medium text-gray-300 mb-2">
-                      {t('form.message')} *
-                    </label>
-                    <textarea
-                      name="message"
-                      value={formData.message}
-                      onChange={handleChange}
-                      required
-                      rows={5}
-                      className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white placeholder-gray-500 focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 outline-none transition-colors resize-none"
-                      placeholder={t('form.messagePlaceholder')}
-                    />
                   </div>
 
                   {error && (

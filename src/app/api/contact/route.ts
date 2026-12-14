@@ -6,7 +6,11 @@ const resend = new Resend(process.env.RESEND_API_KEY);
 export async function POST(request: Request) {
   try {
     const body = await request.json();
-    const { name, email, phone, company, projectType, budget, currency, message } = body;
+    const { name, contact, projectType, budget, currency } = body;
+    const isEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(contact || ''));
+    if (!name || !contact || !projectType) {
+      return NextResponse.json({ error: 'Missing fields' }, { status: 400 });
+    }
 
     // Map project types to readable names
     const projectTypeLabels: Record<string, string> = {
@@ -47,7 +51,7 @@ export async function POST(request: Request) {
     const { error } = await resend.emails.send({
       from: 'ByteCraft Contact <onboarding@resend.dev>',
       to: ['contact@bytecrafttechnologie.com'],
-      replyTo: email,
+      ...(isEmail ? { replyTo: contact } : {}),
       subject: `Nouvelle demande de contact - ${name}`,
       html: `
         <!DOCTYPE html>
@@ -75,21 +79,9 @@ export async function POST(request: Request) {
                     <td style="padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.1); color: white; font-weight: 500;">${name}</td>
                   </tr>
                   <tr>
-                    <td style="padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.1); color: #888;">Email</td>
-                    <td style="padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.1);"><a href="mailto:${email}" style="color: #22d3ee; text-decoration: none;">${email}</a></td>
+                    <td style="padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.1); color: #888;">Contact</td>
+                    <td style="padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.1); color: white;">${contact}</td>
                   </tr>
-                  ${phone ? `
-                  <tr>
-                    <td style="padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.1); color: #888;">Téléphone</td>
-                    <td style="padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.1); color: white;">${phone}</td>
-                  </tr>
-                  ` : ''}
-                  ${company ? `
-                  <tr>
-                    <td style="padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.1); color: #888;">Entreprise</td>
-                    <td style="padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.1); color: white;">${company}</td>
-                  </tr>
-                  ` : ''}
                 </table>
               </div>
 
@@ -110,17 +102,9 @@ export async function POST(request: Request) {
                 </table>
               </div>
 
-              <!-- Message -->
-              <div>
-                <h2 style="color: #22d3ee; font-size: 16px; margin: 0 0 15px 0; text-transform: uppercase; letter-spacing: 1px;">Message</h2>
-                <div style="background-color: rgba(255,255,255,0.05); border-radius: 12px; padding: 20px; border-left: 4px solid #22d3ee;">
-                  <p style="color: #e0e0e0; margin: 0; line-height: 1.6; white-space: pre-wrap;">${message}</p>
-                </div>
-              </div>
-
               <!-- CTA -->
               <div style="margin-top: 30px; text-align: center;">
-                <a href="mailto:${email}?subject=Re: Votre demande de projet - ByteCraft Technologies"
+                <a href="${isEmail ? `mailto:${contact}?subject=Re: Votre demande de projet - ByteCraft Technologies` : `tel:${String(contact).replace(/[^+\d]/g, '')}`}"
                    style="display: inline-block; background: linear-gradient(135deg, #22d3ee 0%, #5EA1D6 100%); color: white; text-decoration: none; padding: 14px 30px; border-radius: 30px; font-weight: 600; font-size: 14px;">
                   Répondre à ${name}
                 </a>

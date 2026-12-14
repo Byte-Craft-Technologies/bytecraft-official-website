@@ -69,6 +69,54 @@
     "ctaText": "Need a custom service?",
     "ctaButton": "Let's discuss your project"
   },
+  "pricing": {
+    "badge": "Pricing",
+    "title": "Clear offers, upfront prices",
+    "description": "Pick the starting point that fits your project. Every quote is tailored to your needs.",
+    "from": "From",
+    "perMonth": "/month",
+    "popular": "Most requested",
+    "cta": "Request this pack",
+    "footer": "30 days of free fixes after delivery · Pay in 3 instalments (30% / 40% / 30%)",
+    "packs": {
+      "discovery": {
+        "name": "Discovery",
+        "price": "€350",
+        "duration": "5 days",
+        "description": "Scoping your project: requirements, mockups, accurate estimate.",
+        "features": ["Scoping workshop", "Mockups and user flows", "Detailed quote"],
+        "note": "Deducted from the project price if you continue with us"
+      },
+      "vitrine": {
+        "name": "Showcase",
+        "price": "€1,200",
+        "duration": "10 days",
+        "description": "A professional website to present your business.",
+        "features": ["Up to 5 pages", "Basic SEO", "Mobile responsive"]
+      },
+      "reservation": {
+        "name": "Booking",
+        "price": "€5,000",
+        "duration": "4 to 6 weeks",
+        "description": "Online booking and payment with an admin back-office.",
+        "features": ["Online payment", "Management back-office", "Automatic notifications"]
+      },
+      "mvp": {
+        "name": "MVP",
+        "price": "€8,000",
+        "duration": "6 weeks",
+        "description": "Your digital product ready to be tested with real users.",
+        "features": ["Web or mobile app", "Core features", "Launch support"]
+      },
+      "maintenance": {
+        "name": "Maintenance",
+        "price": "€79",
+        "duration": "No minimum commitment",
+        "description": "Updates, backups and small improvements.",
+        "features": ["Security updates", "Backups", "Email support"]
+      }
+    }
+  },
   "realisations": {
     "badge": "Portfolio",
     "title": "Our Work",
@@ -141,16 +189,8 @@
     "form": {
       "name": "Full name",
       "namePlaceholder": "John Doe",
-      "email": "Email",
-      "emailPlaceholder": "john@example.com",
-      "phone": "Phone",
-      "phonePlaceholder": "+1 202 555 0147",
-      "company": "Company",
-      "companyPlaceholder": "Your company",
       "projectType": "Project type",
       "budget": "Estimated budget",
-      "message": "Describe your project",
-      "messagePlaceholder": "Tell us about your project, your goals, and your constraints...",
       "submit": "Send my request",
       "sending": "Sending...",
       "successTitle": "Message sent!",
@@ -170,7 +210,9 @@
         "USD": "US dollar",
         "GBP": "Pound sterling",
         "FCFA": "CFA franc"
-      }
+      },
+      "contact": "Email or phone",
+      "contactPlaceholder": "john@example.com or phone"
     }
   },
   "meta": {

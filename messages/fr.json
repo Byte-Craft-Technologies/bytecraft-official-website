@@ -69,6 +69,54 @@
     "ctaText": "Besoin d'un service sur mesure ?",
     "ctaButton": "Discutons de votre projet"
   },
+  "pricing": {
+    "badge": "Offres",
+    "title": "Des offres claires, des prix annoncés",
+    "description": "Choisissez le point de départ qui correspond à votre projet. Chaque devis est ajusté à vos besoins.",
+    "from": "À partir de",
+    "perMonth": "/mois",
+    "popular": "Le plus demandé",
+    "cta": "Demander ce pack",
+    "footer": "30 jours de corrections offerts après livraison · Paiement en 3 fois (30 % / 40 % / 30 %)",
+    "packs": {
+      "discovery": {
+        "name": "Discovery",
+        "price": "350 €",
+        "duration": "5 jours",
+        "description": "Cadrage de votre projet : besoins, maquettes, estimation précise.",
+        "features": ["Atelier de cadrage", "Maquettes et parcours", "Devis détaillé"],
+        "note": "Déduit du prix du projet si vous continuez avec nous"
+      },
+      "vitrine": {
+        "name": "Vitrine",
+        "price": "1 200 €",
+        "duration": "10 jours",
+        "description": "Un site professionnel pour présenter votre activité.",
+        "features": ["Jusqu'à 5 pages", "SEO de base", "Responsive mobile"]
+      },
+      "reservation": {
+        "name": "Réservation",
+        "price": "5 000 €",
+        "duration": "4 à 6 semaines",
+        "description": "Réservation et paiement en ligne avec espace d'administration.",
+        "features": ["Paiement en ligne", "Back-office de gestion", "Notifications automatiques"]
+      },
+      "mvp": {
+        "name": "MVP",
+        "price": "8 000 €",
+        "duration": "6 semaines",
+        "description": "Votre produit numérique prêt à être testé auprès de vrais utilisateurs.",
+        "features": ["Application web ou mobile", "Fonctionnalités essentielles", "Accompagnement au lancement"]
+      },
+      "maintenance": {
+        "name": "Maintenance",
+        "price": "79 €",
+        "duration": "Sans engagement de durée",
+        "description": "Mises à jour, sauvegardes et petites évolutions.",
+        "features": ["Mises à jour de sécurité", "Sauvegardes", "Support par e-mail"]
+      }
+    }
+  },
   "realisations": {
     "badge": "Nos projets",
     "title": "Nos Réalisations",
@@ -141,16 +189,8 @@
     "form": {
       "name": "Nom complet",
       "namePlaceholder": "Jean Dupont",
-      "email": "E-mail",
-      "emailPlaceholder": "jean.dupont@exemple.fr",
-      "phone": "Téléphone",
-      "phonePlaceholder": "+33 6 12 34 56 78",
-      "company": "Entreprise",
-      "companyPlaceholder": "Votre entreprise",
       "projectType": "Type de projet",
       "budget": "Budget estimé",
-      "message": "Décrivez votre projet",
-      "messagePlaceholder": "Parlez-nous de votre projet, de vos objectifs et de vos contraintes...",
       "submit": "Envoyer ma demande",
       "sending": "Envoi en cours...",
       "successTitle": "Message envoyé !",
@@ -170,7 +210,9 @@
         "USD": "Dollar américain",
         "GBP": "Livre sterling",
         "FCFA": "Franc CFA"
-      }
+      },
+      "contact": "E-mail ou téléphone",
+      "contactPlaceholder": "jean@exemple.fr ou 06 12 34 56 78"
     }
   },
   "meta": {
