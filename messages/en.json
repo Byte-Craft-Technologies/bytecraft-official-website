@@ -66,21 +66,21 @@
       },
       "vitrine": {
         "name": "Showcase",
-        "price": "€1,200",
+        "price": "€1,354",
         "duration": "10 days",
         "description": "A professional website to present your business.",
         "features": ["Up to 5 pages", "Basic SEO", "Mobile responsive"]
       },
       "reservation": {
         "name": "Booking",
-        "price": "€5,000",
+        "price": "€3,956",
         "duration": "4 to 6 weeks",
         "description": "Online booking and payment with an admin back-office.",
         "features": ["Online payment", "Management back-office", "Automatic notifications"]
       },
       "mvp": {
         "name": "MVP",
-        "price": "€8,000",
+        "price": "€7,630",
         "duration": "6 weeks",
         "description": "Your digital product ready to be tested with real users.",
         "features": ["Web or mobile app", "Core features", "Launch support"]

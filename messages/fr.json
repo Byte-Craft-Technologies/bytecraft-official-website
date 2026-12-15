@@ -66,21 +66,21 @@
       },
       "vitrine": {
         "name": "Vitrine",
-        "price": "1 200 €",
+        "price": "1 354 €",
         "duration": "10 jours",
         "description": "Un site professionnel pour présenter votre activité.",
         "features": ["Jusqu'à 5 pages", "SEO de base", "Responsive mobile"]
       },
       "reservation": {
         "name": "Réservation",
-        "price": "5 000 €",
+        "price": "3 956 €",
         "duration": "4 à 6 semaines",
         "description": "Réservation et paiement en ligne avec espace d'administration.",
         "features": ["Paiement en ligne", "Back-office de gestion", "Notifications automatiques"]
       },
       "mvp": {
         "name": "MVP",
-        "price": "8 000 €",
+        "price": "7 630 €",
         "duration": "6 semaines",
         "description": "Votre produit numérique prêt à être testé auprès de vrais utilisateurs.",
         "features": ["Application web ou mobile", "Fonctionnalités essentielles", "Accompagnement au lancement"]
