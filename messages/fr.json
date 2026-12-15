@@ -8,9 +8,9 @@
     "cta": "Demander un devis"
   },
   "hero": {
-    "title1": "Sites et applications de réservation",
-    "title2": "pour PME de services",
-    "description": "Restaurants, garages, salles de sport : un site clair avec réservation et paiement en ligne, des prix affichés et 30 jours de corrections offerts après livraison.",
+    "title1": "Transformez vos idées en",
+    "title2": "solutions digitales",
+    "description": "Nous concevons et développons des applications web et mobiles sur mesure pour propulser votre entreprise vers le succès.",
     "cta1": "Réserver un appel gratuit de 15 min",
     "cta2": "Voir nos réalisations",
     "experienceBefore": "Une expertise de ",
@@ -31,14 +31,18 @@
       "description": "Vos clients réservent et paient en ligne, vous gérez tout depuis un espace simple.",
       "details": ["Réservation en ligne 24h/24", "Paiement en ligne sécurisé", "Back-office pour gérer vos créneaux", "Livré en 4 à 6 semaines"]
     },
+    "automation": {
+      "title": "Automatisation sur mesure",
+      "description": "Ce qui vous prend du temps, fait automatiquement : rappels, réponses aux clients, suivi.",
+      "details": ["Rappels de rendez-vous automatiques", "Assistant qui répond à vos clients", "Suivi depuis votre téléphone ou votre ordinateur", "Application web, mobile ou IA selon votre besoin"]
+    },
     "care": {
       "title": "Maintenance et support",
       "description": "Votre site reste à jour, sauvegardé et sécurisé, avec quelqu'un à qui parler.",
       "details": ["Mises à jour et sauvegardes", "Corrections et support", "Sans engagement long"]
     },
-    "agileTitle": "Méthodologie Agile",
-    "agileDescription": "Sprints, itérations et livraisons continues",
-    "others": "Besoin d'autre chose ? Nous réalisons aussi des applications mobiles, des API, de l'IA et du conseil technique.",
+    "agileTitle": "Un projet suivi pas à pas",
+    "agileDescription": "Vous voyez le travail avancer et vous validez chaque étape",
     "ctaText": "Besoin d'un service sur mesure ?",
     "ctaButton": "Discutons de votre projet"
   },
@@ -62,21 +66,21 @@
       },
       "vitrine": {
         "name": "Vitrine",
-        "price": "1 200 €",
+        "price": "1 354 €",
         "duration": "10 jours",
         "description": "Un site professionnel pour présenter votre activité.",
         "features": ["Jusqu'à 5 pages", "SEO de base", "Responsive mobile"]
       },
       "reservation": {
         "name": "Réservation",
-        "price": "5 000 €",
+        "price": "3 956 €",
         "duration": "4 à 6 semaines",
         "description": "Réservation et paiement en ligne avec espace d'administration.",
         "features": ["Paiement en ligne", "Back-office de gestion", "Notifications automatiques"]
       },
       "mvp": {
         "name": "MVP",
-        "price": "8 000 €",
+        "price": "7 630 €",
         "duration": "6 semaines",
         "description": "Votre produit numérique prêt à être testé auprès de vrais utilisateurs.",
         "features": ["Application web ou mobile", "Fonctionnalités essentielles", "Accompagnement au lancement"]
@@ -96,6 +100,7 @@
     "description": "Découvrez quelques-uns de nos projets qui témoignent de notre expertise et de notre engagement envers l'excellence.",
     "viewProject": "Voir le projet",
     "viewStore": "Voir sur l'App Store",
+    "viewAndroid": "Voir sur Google Play",
     "ctaText": "Vous avez un projet en tête ?",
     "ctaButton": "Discutons de votre projet",
     "project1": {

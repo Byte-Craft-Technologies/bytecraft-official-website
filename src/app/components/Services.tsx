@@ -14,7 +14,6 @@ const Services = () => {
       titleKey: 'site.title',
       descriptionKey: 'site.description',
       detailsKey: 'site.details',
-      technologies: ['Next.js', 'React JS', 'WordPress'],
       color: 'from-blue-500 to-cyan-500',
     },
     {
@@ -23,8 +22,15 @@ const Services = () => {
       titleKey: 'booking.title',
       descriptionKey: 'booking.description',
       detailsKey: 'booking.details',
-      technologies: ['Next.js', 'Spring Boot', 'PostgreSQL'],
       color: 'from-green-500 to-emerald-500',
+    },
+    {
+      id: 'automation',
+      icon: '⚡',
+      titleKey: 'automation.title',
+      descriptionKey: 'automation.description',
+      detailsKey: 'automation.details',
+      color: 'from-purple-500 to-pink-500',
     },
     {
       id: 'care',
@@ -32,7 +38,6 @@ const Services = () => {
       titleKey: 'care.title',
       descriptionKey: 'care.description',
       detailsKey: 'care.details',
-      technologies: ['Docker', 'Vercel', 'GitHub Actions'],
       color: 'from-cyan-500 to-blue-500',
     },
   ];
@@ -58,7 +63,7 @@ const Services = () => {
         </div>
 
         {/* Services Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-20">
+        <div className="grid md:grid-cols-2 xl:grid-cols-4 gap-6 mb-20">
           {services.map((service) => {
             const details = t.raw(service.detailsKey) as string[];
             return (
@@ -103,24 +108,10 @@ const Services = () => {
                     </li>
                   ))}
                 </ul>
-
-                {/* Technologies */}
-                <div className="flex flex-wrap gap-1.5 pt-4 border-t border-white/10">
-                  {service.technologies.map((tech, index) => (
-                    <span
-                      key={index}
-                      className="px-2 py-0.5 rounded-md bg-white/5 border border-white/10 text-gray-400 text-xs"
-                    >
-                      {tech}
-                    </span>
-                  ))}
-                </div>
               </div>
             );
           })}
         </div>
-
-        <p className="text-center text-gray-400 -mt-12 mb-20">{t('others')}</p>
 
         {/* Agile badge */}
         <div className="mt-16 flex justify-center">

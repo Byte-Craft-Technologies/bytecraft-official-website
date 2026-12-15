@@ -11,6 +11,7 @@ interface Project {
   descriptionKey: string;
   link: string;
   storeLink?: string;
+  androidLink?: string;
   technologies: string[];
   color: string;
   icon: string;
@@ -65,11 +66,13 @@ const Realisations = () => {
       categoryKey: "project4.category",
       descriptionKey: "project4.description",
       link: "https://www.afroverse.io/",
+      storeLink: "https://apps.apple.com/fr/app/afroverse/id6762316414",
+      androidLink: "https://play.google.com/store/apps/details?id=io.afroverse.app",
       technologies: ["React", "Python", "FastAPI", "LangChain", "PostgreSQL", "Alembic"],
       color: "from-purple-500 to-pink-500",
       icon: "🌍",
-      iconImage: "/afroverse-icon.svg",
-      heroBg: "/afroverse-icon.svg",
+      iconImage: "/afroverse-icon.jpg",
+      heroBg: "/afroverse-icon.jpg",
     },
     {
       id: 5,
@@ -193,7 +196,7 @@ const Realisations = () => {
                   </div>
 
                   {project.storeLink ? (
-                    <div className="flex gap-4">
+                    <div className="flex flex-wrap gap-x-4 gap-y-2">
                       <a
                         href={project.link}
                         target="_blank"
@@ -216,6 +219,19 @@ const Realisations = () => {
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
                         </svg>
                       </a>
+                      {project.androidLink && (
+                      <a
+                        href={project.androidLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center text-amber-400 text-sm font-medium hover:text-amber-300 transition-colors"
+                      >
+                        <span>{t('viewAndroid')}</span>
+                        <svg className="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                      </a>
+                      )}
                     </div>
                   ) : (
                     <div className="flex items-center text-cyan-400 text-sm font-medium">

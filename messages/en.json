@@ -8,9 +8,9 @@
     "cta": "Get a quote"
   },
   "hero": {
-    "title1": "Booking websites and apps",
-    "title2": "for service businesses",
-    "description": "Restaurants, garages, gyms: a clear website with online booking and payment, upfront prices and 30 days of free fixes after delivery.",
+    "title1": "Transform your ideas into",
+    "title2": "digital solutions",
+    "description": "We design and build custom web and mobile applications to help your business succeed.",
     "cta1": "Book a free 15-min call",
     "cta2": "View our work",
     "experienceBefore": "",
@@ -31,14 +31,18 @@
       "description": "Your customers book and pay online, and you manage everything from a simple back office.",
       "details": ["Online booking 24/7", "Secure online payment", "Back office to manage your slots", "Delivered in 4 to 6 weeks"]
     },
+    "automation": {
+      "title": "Custom automation",
+      "description": "What eats your time, done automatically: reminders, customer replies, follow-up.",
+      "details": ["Automatic appointment reminders", "Assistant that answers your customers", "Follow-up from your phone or computer", "Web app, mobile app or AI, depending on your need"]
+    },
     "care": {
       "title": "Maintenance and support",
       "description": "Your site stays up to date, backed up and secure, with someone to talk to.",
       "details": ["Updates and backups", "Fixes and support", "No long-term commitment"]
     },
-    "agileTitle": "Agile Methodology",
-    "agileDescription": "Sprints, iterations, and continuous delivery",
-    "others": "Need something else? We also build mobile apps, APIs, AI and technical consulting.",
+    "agileTitle": "A project you follow step by step",
+    "agileDescription": "You see the work progress and approve each stage",
     "ctaText": "Need a custom service?",
     "ctaButton": "Let's discuss your project"
   },
@@ -62,21 +66,21 @@
       },
       "vitrine": {
         "name": "Showcase",
-        "price": "€1,200",
+        "price": "€1,354",
         "duration": "10 days",
         "description": "A professional website to present your business.",
         "features": ["Up to 5 pages", "Basic SEO", "Mobile responsive"]
       },
       "reservation": {
         "name": "Booking",
-        "price": "€5,000",
+        "price": "€3,956",
         "duration": "4 to 6 weeks",
         "description": "Online booking and payment with an admin back-office.",
         "features": ["Online payment", "Management back-office", "Automatic notifications"]
       },
       "mvp": {
         "name": "MVP",
-        "price": "€8,000",
+        "price": "€7,630",
         "duration": "6 weeks",
         "description": "Your digital product ready to be tested with real users.",
         "features": ["Web or mobile app", "Core features", "Launch support"]
@@ -96,6 +100,7 @@
     "description": "Discover some of our projects that demonstrate our expertise and commitment to excellence.",
     "viewProject": "View project",
     "viewStore": "View on the App Store",
+    "viewAndroid": "View on Google Play",
     "ctaText": "Have a project in mind?",
     "ctaButton": "Let's discuss your project",
     "project1": {
