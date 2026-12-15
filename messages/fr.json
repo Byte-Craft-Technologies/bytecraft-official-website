@@ -31,25 +31,15 @@
       "description": "Vos clients réservent et paient en ligne, vous gérez tout depuis un espace simple.",
       "details": ["Réservation en ligne 24h/24", "Paiement en ligne sécurisé", "Back-office pour gérer vos créneaux", "Livré en 4 à 6 semaines"]
     },
+    "automation": {
+      "title": "Automatisation sur mesure",
+      "description": "Ce qui vous prend du temps, fait automatiquement : rappels, réponses aux clients, suivi.",
+      "details": ["Rappels de rendez-vous automatiques", "Assistant qui répond à vos clients", "Suivi depuis votre téléphone ou votre ordinateur", "Application web, mobile ou IA selon votre besoin"]
+    },
     "care": {
       "title": "Maintenance et support",
       "description": "Votre site reste à jour, sauvegardé et sécurisé, avec quelqu'un à qui parler.",
       "details": ["Mises à jour et sauvegardes", "Corrections et support", "Sans engagement long"]
-    },
-    "webapp": {
-      "title": "Application web",
-      "description": "Un outil en ligne sur mesure pour gérer votre activité, accessible depuis n'importe quel navigateur.",
-      "details": ["Espace client et espace équipe", "Tableaux de bord et suivi", "Facturation, stocks, planning"]
-    },
-    "mobile": {
-      "title": "Application mobile",
-      "description": "Une application pour iPhone et Android, que vos clients installent sur leur téléphone.",
-      "details": ["iPhone et Android", "Notifications pour vos clients", "Fonctionne même sans connexion"]
-    },
-    "ai": {
-      "title": "Intelligence artificielle",
-      "description": "Des assistants et automatisations qui vous font gagner du temps au quotidien.",
-      "details": ["Assistant qui répond à vos clients", "Tâches répétitives automatisées", "Intégré à vos outils existants"]
     },
     "agileTitle": "Un projet suivi pas à pas",
     "agileDescription": "Vous voyez le travail avancer et vous validez chaque étape",

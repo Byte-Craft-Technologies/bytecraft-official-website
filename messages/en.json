@@ -31,25 +31,15 @@
       "description": "Your customers book and pay online, and you manage everything from a simple back office.",
       "details": ["Online booking 24/7", "Secure online payment", "Back office to manage your slots", "Delivered in 4 to 6 weeks"]
     },
+    "automation": {
+      "title": "Custom automation",
+      "description": "What eats your time, done automatically: reminders, customer replies, follow-up.",
+      "details": ["Automatic appointment reminders", "Assistant that answers your customers", "Follow-up from your phone or computer", "Web app, mobile app or AI, depending on your need"]
+    },
     "care": {
       "title": "Maintenance and support",
       "description": "Your site stays up to date, backed up and secure, with someone to talk to.",
       "details": ["Updates and backups", "Fixes and support", "No long-term commitment"]
-    },
-    "webapp": {
-      "title": "Web application",
-      "description": "A custom online tool to run your business, available from any browser.",
-      "details": ["Customer and team areas", "Dashboards and tracking", "Invoicing, stock, scheduling"]
-    },
-    "mobile": {
-      "title": "Mobile app",
-      "description": "An app for iPhone and Android that your customers install on their phone.",
-      "details": ["iPhone and Android", "Notifications for your customers", "Works even without a connection"]
-    },
-    "ai": {
-      "title": "Artificial intelligence",
-      "description": "Assistants and automations that save you time every day.",
-      "details": ["Assistant that answers your customers", "Repetitive tasks automated", "Connected to your existing tools"]
     },
     "agileTitle": "A project you follow step by step",
     "agileDescription": "You see the work progress and approve each stage",
